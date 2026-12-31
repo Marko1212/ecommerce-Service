@@ -29,8 +29,8 @@
 	<properties>
 		<java.version>17</java.version>
 		<jacoco.version>0.8.11</jacoco.version>
-		<sonar.projectKey>sonunigambar_ecommerce-Service</sonar.projectKey>
-		<sonar.organization>portfolio-service</sonar.organization>
+		<sonar.projectKey>Marko1212_ecommerce-Service</sonar.projectKey>
+		<sonar.organization>marko1212</sonar.organization>
 		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 		<sonar.java.binaries>target/classes</sonar.java.binaries>
 	</properties>
@@ -57,6 +57,11 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
