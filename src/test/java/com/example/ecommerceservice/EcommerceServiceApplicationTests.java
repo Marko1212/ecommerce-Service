@@ -5,7 +5,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;
 
 @SpringBootTest
-@ActiveProfiles("test")
+// Disabled so tests use the AWS database (prod profile); uncomment to use in-memory H2
+// @ActiveProfiles("test")
 class EcommerceServiceApplicationTests {
 
 	@Test

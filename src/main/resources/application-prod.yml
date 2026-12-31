@@ -1,5 +1,5 @@
 spring:
   datasource:
-    url: jdbc:mysql://database-1.cdmqc8e6ui91.ap-southeast-2.rds.amazonaws.com:3306/myprodDB
+    url: jdbc:mysql://database-1.crc6kg686jlr.eu-north-1.rds.amazonaws.com:3306/myprodDB
     username: admin
-    password: Sonu#1234
+    password: ${DB_PASSWORD}
